@@ -1,0 +1,16 @@
+filename,true,predicted,confidence
+tile_022_r2c6.png,dent,dent,0.858
+tile_062_r4c14.png,dent,dent,0.891
+can_defect_20.png,hole,hole,0.98
+tile_007_r1c7.png,hole,hole,0.648
+tile_011_r1c11.png,hole,hole,0.904
+tile_014_r1c14.png,hole,hole,0.622
+tile_028_r2c12.png,hole,hole,0.979
+tile_033_r3c1.png,hole,hole,0.746
+tile_048_r3c16.png,hole,hole,0.908
+tile_057_r4c9.png,hole,hole,0.888
+tile_058_r4c10.png,hole,hole,0.977
+tile_063_r4c15.png,hole,hole,0.416
+tile_075_r5c11.png,hole,hole,0.536
+tile_020_r2c4.png,scratch,scratch,0.973
+tile_078_r5c14.png,stain,hole,0.87

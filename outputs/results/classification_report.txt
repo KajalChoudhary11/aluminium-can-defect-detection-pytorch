@@ -1,0 +1,10 @@
+              precision    recall  f1-score   support
+
+        dent       1.00      1.00      1.00         2
+        hole       0.92      1.00      0.96        11
+     scratch       1.00      1.00      1.00         1
+       stain       0.00      0.00      0.00         1
+
+    accuracy                           0.93        15
+   macro avg       0.73      0.75      0.74        15
+weighted avg       0.87      0.93      0.90        15
